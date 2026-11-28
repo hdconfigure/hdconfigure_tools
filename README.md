@@ -7,4 +7,4 @@ An easy-to-use, lightweight package manager built exclusively for **Debian Stabl
 Run the following command in your terminal to clone, install, and clean up automatically:
 
 ```sh
-if git clone [https://github.com/hdconfigure/hdconfigure_tools](https://github.com/hdconfigure/hdconfigure_tools) /tmp/hdconfigure_tools; then if sh /tmp/hdconfigure_tools/install.sh; then rm -rf /tmp/hdconfigure_tools; fi; fi
+if git clone https://github.com/hdconfigure/hdconfigure_tools /tmp/hdconfigure_tools; then if sh /tmp/hdconfigure_tools/install.sh; then rm -rf /tmp/hdconfigure_tools; fi; fi
