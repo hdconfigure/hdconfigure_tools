@@ -8,3 +8,7 @@ Run the following command in your terminal to clone, install, and clean up autom
 
 ```sh
 if git clone https://github.com/hdconfigure/hdconfigure_tools /tmp/hdconfigure_tools; then if sh /tmp/hdconfigure_tools/install.sh; then rm -rf /tmp/hdconfigure_tools; fi; fi
+
+## Add to Path
+```sh
+case ":$PATH:" in *":/home/vboxuser/.config/hdconfigure/tools/path:"*) ;; *) echo 'export PATH="/home/vboxuser/.config/hdconfigure/tools/path:$PATH"' >> ~/.profile ;; esac
